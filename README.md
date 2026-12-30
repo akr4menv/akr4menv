@@ -11,16 +11,6 @@
 
 </div>
 
-## `~/what-i-build`
-
-```text
-work/
-|-- ai-solutions/     AI that solves real business problems
-|-- online-stores/    storefronts, product pages, checkout flows
-|-- dashboards/       admin panels for orders and products
-|-- landing-pages/    responsive pages for brands and businesses
-`-- mobile-apps/      cross-platform apps with Flutter
-```
 
 ## `~/tech-stack`
 
