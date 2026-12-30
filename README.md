@@ -54,7 +54,7 @@ work/
 
 ## `~/contact`
 
-Have a business problem AI could solve, or a store to launch? Send me a message.
 
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contactakramdev23@gmail.com)
 
