@@ -9,21 +9,7 @@
 ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝
 ```
 
-**I build AI that solves business problems, and online stores for e-commerce brands**
-
 </div>
-
-```text
-   ____________________      akram@annaba
-  |  ________________  |     ---------------------------------------
-  | |                | |     Role ....... Freelance Web and AI Developer
-  | |  > npm run dev | |     Location ... Annaba, Algeria
-  | |  > ready _     | |     Focus ...... AI for business, e-commerce
-  | |________________| |     Studies .... Economics and finance
-  |____________________|     Coding ..... Since May 2023
-  /  ================  \     Speaks ..... Arabic, English
- /______________________\    Open to .... Freelance projects
-```
 
 ## `~/what-i-build`
 
@@ -72,10 +58,3 @@ Have a business problem AI could solve, or a store to launch? Send me a message.
 
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 
-```text
-+-----------------------------------------+
-|  $ echo "Thanks for stopping by"        |
-|  Thanks for stopping by                 |
-|  $ _                                    |
-+-----------------------------------------+
-```
